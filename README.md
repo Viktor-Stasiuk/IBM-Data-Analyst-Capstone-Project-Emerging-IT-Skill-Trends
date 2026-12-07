@@ -29,7 +29,7 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
   - `Web-Scraping-Lab.ipynb` *(Lab 4)* — Extracting programming language names and average annual salaries from HTML tables and saving the cleaned dataset to `popular-languages.csv`.
 - [x] **Exploring Data (Lab 5 | Checklist: 100%):**
   - `M1ExploreDataSet-lab_V2.ipynb` *(Lab 5)* — Initial inspection of the Stack Overflow Developer Survey dataset (`65,457` rows, `114` columns, column data types, approximate mean respondent age of `32.68` years, and `185` unique countries).
-- [ ] **Graded Quiz: Data Collection**
+- [x] **Graded Quiz: Data Collection**
 
 ### Module 2 — Data Wrangling
 - [ ] **Labs 6–7:** Finding & Removing Duplicates
