@@ -1,4 +1,5 @@
 # IBM Data Analyst Capstone Project: Emerging IT Skill Trends
+
 IBM Data Analyst Capstone: Collecting, wrangling, and analyzing global tech skill trends from job APIs, web scraping, and the Stack Overflow Developer Survey using Python, Pandas, Excel, and IBM Cognos Analytics.
 
 An end-to-end data analytics project completed as part of the **IBM Data Analyst Professional Certificate** (via **NPower Canada — AI & Data Analytics Program**).
@@ -22,7 +23,8 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 - [x] **Module 1 — Data Collection (APIs):**
   - `PY0101EN-5 3_Requests_HTTP.ipynb` — HTTP protocol fundamentals (`GET`/`POST`, headers, status codes, JSON and binary file handling).
   - `Collecting_job_data_using_APIs-Lab.ipynb` — Querying the Jobs REST API, counting open roles across 7 major US tech hubs and 12 key technical skills, and exporting structured Excel reports (`job-postings.xlsx`, `job-postings-skills.xlsx`).
-- [ ] **Module 2 — Data Collection (Web Scraping):** Extracting tabular technology data from HTML pages using `BeautifulSoup`.
+- [x] **Module 2 — Data Collection (Web Scraping):**
+  - `Web-Scraping-Lab.ipynb` — Extracting tabular programming language and average annual salary data from HTML pages using `requests` and `BeautifulSoup`, and exporting the cleaned dataset to `popular-languages.csv`.
 - [ ] **Module 3 — Data Wrangling:** Handling duplicates, missing values, and data normalization.
 - [ ] **Module 4 — Exploratory Data Analysis (EDA):** Statistical analysis, distribution checks, outlier detection, and correlation insights.
 - [ ] **Module 5 — Data Visualization & Dashboarding:** Interactive executive dashboard built in **IBM Cognos Analytics** alongside Python visualizations.
@@ -31,7 +33,22 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 ## Repository Structure
 
 ```text
-├── Collecting_job_data_using_APIs-Lab.ipynb   # Lab 2: Collecting & analyzing job postings via API
-├── job-postings.xlsx                          # Exported job counts by US location
-├── job-postings-skills.xlsx                   # Exported job counts across 12 key tech skills
-└── README.md                                  # Project documentation
+├── 01_Data_Collection/
+│   ├── Collecting_job_data_using_APIs-Lab.ipynb   # API Lab: Collecting & analyzing job postings
+│   ├── Jobs_API.ipynb                             # Local Flask server for Jobs REST API
+│   ├── jobs.json                                  # Source job postings dataset (JSON)
+│   ├── job-postings.xlsx                          # Exported job counts by US location
+│   ├── job-postings-skills.xlsx                   # Exported job counts across 12 key tech skills
+│   ├── Web-Scraping-Lab.ipynb                     # Web Scraping Lab: Extracting language salary data
+│   └── popular-languages.csv                      # Scraped programming languages & salaries dataset
+└── README.md                                      # Project documentation
+```
+
+## Tools & Technologies
+- **Languages & Libraries:** Python (`requests`, `pandas`, `openpyxl`, `BeautifulSoup`, `matplotlib`, `seaborn`)
+- **Data Formats & Storage:** REST APIs (Flask), JSON, CSV, Excel (`.xlsx`), SQL
+- **BI & Visualization:** IBM Cognos Analytics, Jupyter Notebook
+- **Version Control:** Git & GitHub
+
+## Author
+**Viktor Stasiuk** — Data & AI Analytics | Calgary, AB, Canada
