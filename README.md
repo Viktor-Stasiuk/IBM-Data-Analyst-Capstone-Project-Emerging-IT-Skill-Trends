@@ -22,11 +22,11 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 - [x] **Module 1 — Data Collection (APIs):**
   - `PY0101EN-5 3_Requests_HTTP.ipynb` — HTTP protocol fundamentals (`GET`/`POST`, headers, status codes, JSON and binary file handling).
   - `Collecting_job_data_using_APIs-Lab.ipynb` — Querying the Jobs REST API, counting open roles across 7 major US tech hubs and 12 key technical skills, and exporting structured Excel reports (`job-postings.xlsx`, `job-postings-skills.xlsx`).
-- [ ] **Module 1 — Data Collection (Web Scraping):** Extracting tabular technology data from HTML pages using `BeautifulSoup`.
-- [ ] **Module 2 — Data Wrangling:** Handling duplicates, missing values, and data normalization.
-- [ ] **Module 3 — Exploratory Data Analysis (EDA):** Statistical analysis, distribution checks, outlier detection, and correlation insights.
-- [ ] **Module 4 — Data Visualization & Dashboarding:** Interactive executive dashboard built in **IBM Cognos Analytics** alongside Python visualizations.
-- [ ] **Module 5 — Final Presentation:** Executive data storytelling deck summarizing key market findings and recommendations.
+- [ ] **Module 2 — Data Collection (Web Scraping):** Extracting tabular technology data from HTML pages using `BeautifulSoup`.
+- [ ] **Module 3 — Data Wrangling:** Handling duplicates, missing values, and data normalization.
+- [ ] **Module 4 — Exploratory Data Analysis (EDA):** Statistical analysis, distribution checks, outlier detection, and correlation insights.
+- [ ] **Module 5 — Data Visualization & Dashboarding:** Interactive executive dashboard built in **IBM Cognos Analytics** alongside Python visualizations.
+- [ ] **Module 6 — Final Presentation:** Executive data storytelling deck summarizing key market findings and recommendations.
 
 ## Repository Structure
 
