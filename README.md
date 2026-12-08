@@ -33,9 +33,9 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 
 ### Module 2 — Data Wrangling
 - [x] **Labs 6–7:** Finding & Removing Duplicates
-- [ ] **Labs 8–9:** Finding & Imputing Missing Values
-- [ ] **Lab 10:** Normalizing Data
-- [ ] **Lab 11 & Graded Quiz:** Data Wrangling Capstone Lab & Assessment
+- [x] **Labs 8–9:** Finding & Imputing Missing Values
+- [x] **Lab 10:** Normalizing Data
+- [x] **Lab 11 & Graded Quiz:** Data Wrangling Capstone Lab & Assessment
 
 ### Module 3 — Exploratory Data Analysis (EDA)
 - [ ] **Lab 12:** Exploratory Data Analysis Overview
