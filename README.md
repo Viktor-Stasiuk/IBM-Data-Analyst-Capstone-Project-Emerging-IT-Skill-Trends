@@ -38,10 +38,10 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 - [x] **Lab 11 & Graded Quiz:** Data Wrangling Capstone Lab & Assessment
 
 ### Module 3 — Exploratory Data Analysis (EDA)
-- [ ] **Lab 12:** Exploratory Data Analysis Overview
-- [ ] **Lab 13:** Analyzing Data Distribution
-- [ ] **Lab 14:** Handling Outliers
-- [ ] **Lab 15 & Graded Quiz:** Finding Correlation & Assessment
+- [x] **Lab 12:** Exploratory Data Analysis Overview
+- [x] **Lab 13:** Analyzing Data Distribution
+- [x] **Lab 14:** Handling Outliers
+- [x] **Lab 15 & Graded Quiz:** Finding Correlation & Assessment
 
 ### Module 4 — Data Visualization
 - [ ] **Lab 16:** Data Visualization Fundamentals
