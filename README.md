@@ -46,7 +46,7 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 ### Module 4 — Data Visualization
 - [x] **Lab 16:** Data Visualization Fundamentals
 - [x] **Labs 17–18:** Visualizing Distribution (*Histograms, Box Plots*)
-- [ ] **Labs 19–20:** Visualizing Relationship (*Scatter Plots, Bubble Plots*)
+- [x] **Labs 19–20:** Visualizing Relationship (*Scatter Plots, Bubble Plots*)
 - [ ] **Labs 21–22:** Visualizing Composition (*Pie Charts, Stacked Charts*)
 - [ ] **Labs 23–24 & Graded Quiz:** Visualizing Comparison (*Line Charts, Bar Charts*) & Assessment
 
