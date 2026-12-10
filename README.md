@@ -47,8 +47,8 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 - [x] **Lab 16:** Data Visualization Fundamentals
 - [x] **Labs 17–18:** Visualizing Distribution (*Histograms, Box Plots*)
 - [x] **Labs 19–20:** Visualizing Relationship (*Scatter Plots, Bubble Plots*)
-- [ ] **Labs 21–22:** Visualizing Composition (*Pie Charts, Stacked Charts*)
-- [ ] **Labs 23–24 & Graded Quiz:** Visualizing Comparison (*Line Charts, Bar Charts*) & Assessment
+- [x] **Labs 21–22:** Visualizing Composition (*Pie Charts, Stacked Charts*)
+- [x] **Labs 23–24 & Graded Quiz:** Visualizing Comparison (*Line Charts, Bar Charts*) & Assessment
 
 ### Module 5 — Building A Dashboard
 - [ ] **Lab 25 / Lab 26:** Building an Interactive Dashboard (*IBM Cognos Analytics / Google Looker Studio*)
