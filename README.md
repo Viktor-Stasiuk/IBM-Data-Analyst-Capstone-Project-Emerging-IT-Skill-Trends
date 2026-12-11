@@ -56,7 +56,7 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 
 ### Module 6 — Final Assignment: Present Your Findings
 - [x] **Executive Data Storytelling Deck:** Compiling insights, visualizations, and strategic recommendations (PowerPoint / PDF)
-- [ ] **Final Project Submission & Evaluation**
+- [x] **Final Project Submission & Evaluation**
 
 ## Repository Structure
 
