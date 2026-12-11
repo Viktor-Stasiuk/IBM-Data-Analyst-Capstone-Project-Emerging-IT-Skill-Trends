@@ -51,11 +51,11 @@ Acting as a **Data Analyst** at a global IT and business consulting firm, this p
 - [x] **Labs 23–24 & Graded Quiz:** Visualizing Comparison (*Line Charts, Bar Charts*) & Assessment
 
 ### Module 5 — Building A Dashboard
-- [ ] **Lab 25 / Lab 26:** Building an Interactive Dashboard (*IBM Cognos Analytics / Google Looker Studio*)
-- [ ] **Graded Quiz:** Building A Dashboard
+- [x] **Lab 25 / Lab 26:** Building an Interactive Dashboard (*IBM Cognos Analytics / Google Looker Studio*)
+- [x] **Graded Quiz:** Building A Dashboard
 
 ### Module 6 — Final Assignment: Present Your Findings
-- [ ] **Executive Data Storytelling Deck:** Compiling insights, visualizations, and strategic recommendations (PowerPoint / PDF)
+- [x] **Executive Data Storytelling Deck:** Compiling insights, visualizations, and strategic recommendations (PowerPoint / PDF)
 - [ ] **Final Project Submission & Evaluation**
 
 ## Repository Structure
